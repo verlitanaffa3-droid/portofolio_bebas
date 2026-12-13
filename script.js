@@ -71,7 +71,7 @@ filterButtons.forEach((button) => {
 // ==============================
 // SCROLL REVEAL
 // ==============================
-const revealElements = document.querySelectorAll(".home-text, .home-image, .section-heading, " + ".about-title, .about-description, .skill-item, " + ".skills-intro, .projects-intro, .project-card, " + ".contact-content");
+const revealElements = document.querySelectorAll(".home-text, .home-image, .section-heading, " + ".about-title, .about-description, .timeline-card, .timeline-intro, .skill-item, " + ".skills-intro, .projects-intro, .project-card, " + ".contact-content");
 
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
